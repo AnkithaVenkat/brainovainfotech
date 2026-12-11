@@ -1,0 +1,1 @@
+Place logo-light.svg, hero-poster.jpg and workflow-poster.jpg here, or update the paths in index.html.
